@@ -14,6 +14,7 @@ dist/
 *.jks
 *.keystore
 
+CLAUDE.md
 .claude/settings.local.json
 
 # Samsung Health Data SDK – download it yourself from developer.samsung.com (see README)
